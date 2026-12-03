@@ -1,3 +1,4 @@
+<!-- Page copy approved by the user December 3, 2026 ("Approve both drafts"). Paste from the Latest version line down. -->
 **Latest version:** https://playdeezgames.github.io/larrikin-of-splorr/
 
 # Larrikin of SPLORR!!

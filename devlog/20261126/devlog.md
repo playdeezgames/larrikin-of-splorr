@@ -1,6 +1,6 @@
 # Larrikin of SPLORR!!, in yer browser
 
-*Draft for December 7, 2026 (not for the post: this line). Post type: Major update or launch. Not yet approved by the user.*
+*Draft for December 7, 2026 (not for the post: this line). Post type: Major update or launch. Approved by the user December 3, 2026 ("Approve both drafts").*
 
 Larrikin of SPLORR!! was my Dungeon Crawler Jam 2022 entry: a Windows terminal game written in VB.NET. It now runs in the browser.
 
