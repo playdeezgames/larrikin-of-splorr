@@ -3,7 +3,7 @@ package game
 import "core:fmt"
 
 // The rules of Larrikin of SPLORR!! (Dungeon Crawler Jam 2022), ported from the VB.NET original in
-// LarrikinOfSPLORR/LOS.Game. The original kept everything in an in-memory SQLite database; here the
+// LarrikinOfSPLORR/LOS.Game (in git history at c3a42ee). The original kept everything in an in-memory SQLite database; here the
 // world is plain arrays. Characters and items keep their creation order, as the database's row ids did,
 // because the screens list them in that order (the first enemy in a room is the one drawn).
 

@@ -34,11 +34,6 @@ rng_range :: proc(r: ^Rng, minimum, maximum: int) -> int {
 	return rng_below(r, maximum - minimum + 1) + minimum
 }
 
-// RNG.FromGenerator(MakeBooleanGenerator(false_weight, true_weight)): True is listed first.
-rng_chance :: proc(r: ^Rng, false_weight, true_weight: int) -> bool {
-	return rng_below(r, false_weight + true_weight) < true_weight
-}
-
 rng_xdy :: proc(r: ^Rng, die_count, die_size: int) -> int {
 	total := 0
 	for _ in 0 ..< die_count {

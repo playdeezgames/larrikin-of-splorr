@@ -1,6 +1,6 @@
 # Quirks of the original, and what the port did with them
 
-The Odin port keeps the VB.NET original's rules, screens and text (LarrikinOfSPLORR/). Where the original had a quirk, it is listed here with what the port does. "Kept" means the port behaves as the 2022 game did.
+The Odin port keeps the VB.NET original's rules, screens and text (`LarrikinOfSPLORR/`, in git history at `c3a42ee`). Where the original had a quirk, it is listed here with what the port does. "Kept" means the port behaves as the 2022 game did.
 
 ## Kept
 

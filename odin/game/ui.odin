@@ -2,7 +2,7 @@ package game
 
 import "core:fmt"
 
-// The screens of the original (LarrikinOfSPLORR/LarrikinOfSPLORR: Program, MainMenu, InPlayMenu and the
+// The screens of the original (LarrikinOfSPLORR/LarrikinOfSPLORR, in git history at c3a42ee: Program, MainMenu, InPlayMenu and the
 // InPlay states). The original was a loop of blocking Spectre.Console prompts; here each prompt is a
 // state, commands arrive from the page one at a time, and the current state draws every frame. Nothing
 // here depends on the browser, so all of it runs natively under test.

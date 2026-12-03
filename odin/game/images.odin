@@ -1,4 +1,4 @@
-// Generated once on November 26, 2026 from the VB.NET original (LarrikinOfSPLORR/LarrikinOfSPLORR/Images and
+// Generated once on November 26, 2026 from the VB.NET original (in git history at c3a42ee; LarrikinOfSPLORR/LarrikinOfSPLORR/Images and
 // InPlay/EndGame/DeadState.vb). The pictures are the original's, adapted there from the Urizen OneBit tileset
 // (vurmux); the reaper is adapted from game-icons.net's Grim Reaper by Lorc. 12 by 12 characters are drawn doubled.
 package game

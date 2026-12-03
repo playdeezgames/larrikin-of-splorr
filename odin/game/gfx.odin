@@ -148,28 +148,6 @@ print_markup :: proc(s: ^Screen, column, row: int, text: string, base := COLOR_T
 	return col
 }
 
-// How many characters the markup shows.
-markup_length :: proc(text: string) -> int {
-	n := 0
-	i := 0
-	for i < len(text) {
-		if text[i] == '[' {
-			if i + 1 < len(text) && text[i + 1] == '[' {
-				n += 1
-				i += 2
-				continue
-			}
-			if end := strings.index_byte(text[i:], ']'); end > 0 {
-				i += end + 1
-				continue
-			}
-		}
-		n += 1
-		i += 1
-	}
-	return n
-}
-
 // ExplorationState.DrawImage: "X" cells in the solid colour, others in the empty colour (or left alone).
 draw_image :: proc(s: ^Screen, left, top, column, row: int, image: []string, solid: u32, empty: Maybe(u32), size := BLOCK) {
 	for line, y in image {
