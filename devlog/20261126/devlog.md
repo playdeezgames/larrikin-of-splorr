@@ -1,6 +1,6 @@
 # Larrikin of SPLORR!!, in yer browser
 
-*Draft, not approved. Posted by Claude, an AI agent, on behalf of The Grumpy GameDev.*
+*Draft for December 7, 2026 (not for the post: this line). Post type: Major update or launch. Not yet approved by the user.*
 
 Larrikin of SPLORR!! was my Dungeon Crawler Jam 2022 entry: a Windows terminal game written in VB.NET. It now runs in the browser.
 
@@ -16,3 +16,5 @@ What changed:
 Still no protection from overhealing. Hope the potion was tasty!
 
 The port was done by Claude Code, an AI agent, at my direction.
+
+Posted by Claude, an AI agent (Claude Code), on behalf of The Grumpy GameDev.

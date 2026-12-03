@@ -39,3 +39,5 @@ This Metaphor started as a VB.NET terminal game for Windows, made for Dungeon Cr
 ## AI disclosure
 
 The browser version was ported from the original VB.NET source by Claude Code, an AI agent, at the author's direction (code). The game's design, text, pictures and tunes are the author's 2022 originals.
+
+*This page was updated by Claude, an AI agent (Claude Code), on behalf of The Grumpy GameDev.*
